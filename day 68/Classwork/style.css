@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    color: white;
+    background-color: rgb(1, 1, 2);
+}
+header{
+    height: 100px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+.head{
+    font-size: 15px;
+    font-weight: 100;
+    display: flex;
+}
+#logo{
+    margin-left: 100px;
+    margin-right: 75px;
+}
+#trial{
+    margin-left: 800px;
+    padding: 12px;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+    border: 1px solid transparent;
+    width: 150px;
+    background:
+    linear-gradient(#111, #111) padding-box,
+    linear-gradient(90deg, rgba(109, 220, 255, 1), rgba(127, 96, 249, 1)) border-box;
+}
+
+#whole{
+    display: flex;
+    gap: 300px;
+}
+#one{
+    margin-top: 220px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-left: 170px;
+}
+#fah{
+    font-size: 80px;
+    font-weight: 700;
+}
+#rah{
+    font-size: 30px;
+}
+#nah{
+    color: gray;
+    font-weight: 200;
+}
+#home{
+    padding: 12px;
+    border-radius: 30px;
+    background-color: black;
+    color: white;
+    border: 1px solid transparent;
+    width: 150px;
+    justify-content: center;
+    margin-left: 150px;
+    background:
+    linear-gradient(#111, #111) padding-box,
+    linear-gradient(90deg, rgba(109, 220, 255, 1), rgba(127, 96, 249, 1)) border-box;
+}
+#two{
+    margin-top: 180px;
+    position: relative;
+    width: 600px;
+    height: 400px;
+}
+
+#gagarini{
+    position: absolute;
+    width: auto;
+    height: 100%;
+}
+#nebula{
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    
+}
