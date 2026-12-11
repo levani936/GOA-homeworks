@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-color: lightyellow;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    width: 100%;
+    display: flex;
+    margin-top: 20px;
+    margin-bottom: 250px;
+}
+#john{
+    color: darkblue;
+    margin-left: 75px;
+}
+#nav{
+    display: flex;
+}
+#realnav{
+    display: flex;
+    gap: 50px;
+    margin-left: 600px;
+    margin-right: 300px;
+    color: darkblue;
+}
+#idk{
+    margin-left: 75px;
+    margin-top: 25px;
+    display: flex;
+    gap: 5px;
+    height: 30px;
+}
+
+
+#h1{
+    margin-left: 600px;
+    margin-right: 600px;
+}
+#idk{
+    display: flex;
+    gap: 20px;
+}
+/* -------------------------------------------------------------------------------------- */
+#one{
+    display: flex;
+    gap: 300px;
+    align-items: center;
+}
+#idk2{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    height: 400px;
+    gap: 15px;
+}
+#productdesigner{
+    margin-left: 75px;
+    color: darkblue;
+}
+#big{
+    font-size: 100px;
+    font-weight: 40px;
+}
+#lotr{
+    font-size: 100px;
+}
+#chud{
+    margin-left: 75px;
+    width: 250px;
+}
+
+#gilbert{
+    margin-left: 225px;
+}
+/* --------------------------------------------------------------------------------------- */
+#about{
+    margin-top: 300px;
+    color: yellow;
+    font-size: 75px;
+    margin-bottom: 20px;
+}
+#yap{
+    margin-left: 75px;
+    margin-bottom: 150px;
+}
+#waffle{
+    display: flex;
+    gap: 30px;
+    flex-direction: column;
+    width: 900px;
+    margin-left: 750px;
+}
+/* ---------------------------------------------------------------------------------------- */
+#work{
+    margin-top: 300px;
+    color: yellow;
+    font-size: 75px;
+    margin-bottom: 20px;
+}
+#tired{
+    margin-left: 75px;
+    margin-bottom: 150px;
+}
+#omni{
+    display: flex;
+    gap: 150px;
+    margin-left: 75px;
+
+}
+#smol{
+    display: flex;
+    gap: 500px;
+    margin-left: 75px;
+}
